@@ -1,0 +1,1 @@
+- 2026-12-12: Added comprehensive test suite (pytest) covering monitor initialization, liveness checks, inactivity timeouts, and recovery states to ensure reliability.
